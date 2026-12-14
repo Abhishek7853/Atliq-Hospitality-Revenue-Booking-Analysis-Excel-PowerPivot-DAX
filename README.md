@@ -1,5 +1,5 @@
-# AtliQ-Hospitality-Revenue-Booking-Analysis-Excel-PowerPivot-DAX
-# AtliQ Hospitality Revenue & Booking Performance Analysis
+# Atliq-Hospitality-Revenue-Booking-Analysis-Excel-PowerPivot-DAX
+# Atliq Hospitality Revenue & Booking Performance Analysis
 
 An end-to-end hospitality analytics and financial reporting project built in **Microsoft Excel** using **Power Pivot** and **DAX**. This analysis evaluates property-level revenue, booking volume, customer ratings, and weekly OTA platform performance across AtliQ Hotels properties.
 
